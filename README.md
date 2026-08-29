@@ -1,3 +1,28 @@
+# Dashboard React - Taller 2
+
+## Cómo ejecutar
+
+\`\`\`bash
+npm install
+npm run dev
+\`\`\`
+
+## Retos implementados
+
+1. UserProfileCard (props + renderizado condicional)
+2. VoteSystem (useState + validacion de limites)
+3. Modo oscuro/claro (estado global en App.jsx)
+4. Formulario con vista previa en tiempo real
+5. FAQItem (acordeon con operador &&)
+
+## Estructura del proyecto
+
+\`\`\`
+src/
+  components/   componentes reutilizables (props)
+  App.jsx       estado global (isDarkMode, usuarios)
+\`\`\`
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
