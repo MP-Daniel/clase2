@@ -33,6 +33,10 @@ const preguntas = [
     pregunta: '¿Qué es el renderizado condicional?',
     respuesta: 'Es mostrar u ocultar elementos según una condición, usando operadores ternarios o el operador &&.',
   },
+  {
+    pregunta: '¿Qué es un hook en React?',
+    respuesta: 'Un hook es una función especial que permite usar estado y otras características de React en componentes funcionales.',
+  }
 ]
 
 function App() {
