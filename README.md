@@ -1,5 +1,8 @@
 # Dashboard React - Taller 2
 
+#nota prueba
+fasdfafasdfadsfasfasd
+
 ## Cómo ejecutar
 
 \`\`\`bash
